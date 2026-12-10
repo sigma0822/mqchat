@@ -1,0 +1,27 @@
+# 配对凭据：psk 泄露等于谁都能往设备发命令
+mqchat-hub.ini
+mqchat-agent.ini
+*.ini
+!docs/*.ini
+
+# 运行期数据
+logs/
+*.log
+agent_id.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

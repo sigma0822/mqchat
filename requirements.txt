@@ -1,0 +1,4 @@
+# MQTT 客户端。VERSION2 回调 API 需要 paho-mqtt >= 2.0
+paho-mqtt>=2.0
+# 可选：没有它也能跑，只是超时杀进程树时只能杀父进程
+psutil>=5.9
